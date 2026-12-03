@@ -1,6 +1,6 @@
 -BEGIN HEADER-
 NASA/POWER Source Native Resolution Daily Data 
-Dates (month/day/year): 01/01/2026 through 12/01/2026 in LST
+Dates (month/day/year): 01/01/2026 through 12/03/2026 in LST
 Location: latitude  22.28   longitude 114.16 
 elevation from MERRA-2: Average for 0.5 x 0.625 degree lat/lon region = 53.17 meters
 The value for missing source data that cannot be computed or is outside of the sources availability range: -999 
@@ -339,8 +339,10 @@ YEAR,MO,DY,ALLSKY_SFC_SW_DWN,CLRSKY_SFC_SW_DWN
 2026,11,24,2.6189,-999.0
 2026,11,25,2.225,-999.0
 2026,11,26,2.7053,-999.0
-2026,11,27,-999.0,-999.0
-2026,11,28,-999.0,-999.0
+2026,11,27,3.9166,-999.0
+2026,11,28,4.3603,-999.0
 2026,11,29,-999.0,-999.0
 2026,11,30,-999.0,-999.0
 2026,12,1,-999.0,-999.0
+2026,12,2,-999.0,-999.0
+2026,12,3,-999.0,-999.0
