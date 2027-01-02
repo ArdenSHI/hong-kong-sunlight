@@ -1,6 +1,6 @@
 -BEGIN HEADER-
 NASA/POWER Source Native Resolution Daily Data 
-Dates (month/day/year): 01/01/2027 through 01/01/2027 in LST
+Dates (month/day/year): 01/01/2027 through 01/02/2027 in LST
 Location: latitude  22.28   longitude 114.16 
 elevation from MERRA-2: Average for 0.5 x 0.625 degree lat/lon region = 53.17 meters
 The value for missing source data that cannot be computed or is outside of the sources availability range: -999 
@@ -10,3 +10,4 @@ CLRSKY_SFC_SW_DWN     CERES SYN1deg Clear Sky Surface Shortwave Downward Irradia
 -END HEADER-
 YEAR,MO,DY,ALLSKY_SFC_SW_DWN,CLRSKY_SFC_SW_DWN
 2027,1,1,-999.0,-999.0
+2027,1,2,-999.0,-999.0
